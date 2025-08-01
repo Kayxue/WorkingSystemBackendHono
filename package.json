@@ -1,0 +1,25 @@
+{
+  "name": "working-system-backend",
+  "scripts": {
+    "dev": "bun run --bun --hot src/index.ts",
+    "start": "bun run --bun src/index.ts"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.2",
+    "@node-rs/argon2": "^2.0.2",
+    "connect-redis": "^9.0.0",
+    "drizzle-kit": "^0.31.4",
+    "drizzle-orm": "0.44.3",
+    "hono": "^4.8.10",
+    "hono-sessions": "^0.8.0",
+    "ioredis": "^5.7.0",
+    "moment": "^2.30.1",
+    "nanoid": "^5.1.5",
+    "nodemailer": "^7.0.5",
+    "zod": "^4.0.14"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.19",
+    "@types/nodemailer": "^6.4.17"
+  }
+}
